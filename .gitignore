@@ -32,3 +32,7 @@ Thumbs.db
 .idea/
 .vscode/
 *.log
+
+# Course reference files, local archive and migration records.
+/docs/course/
+/archive/

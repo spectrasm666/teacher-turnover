@@ -1,0 +1,58 @@
+,importance
+num__experience_ped,0.414172468787172
+bin__class_manager,0.24054902068824688
+num__age,0.19221566811146715
+num__n_parallels,0.086299533275723
+cat__qualification_group_не указано,0.01894361401799111
+num__students_per_building,0.017164127897370405
+cat__qualification_group_высшая,0.015483760109617627
+num__min_parallel,0.008077915559867619
+num__students_num,0.007093891552544142
+cat__speciality_по комплексной безопасности,0.0
+cat__speciality_по контролю качества образования,0.0
+cat__speciality_физики,0.0
+"cat__speciality_по содержанию образования, конвергенции образовательных программ",0.0
+"cat__speciality_по социализации, воспитанию и безопасности обучающихся",0.0
+cat__speciality_обществознания,0.0
+cat__speciality_по управлению ресурсами,0.0
+cat__speciality_права,0.0
+cat__speciality_русского языка,0.0
+cat__speciality_технологии,0.0
+cat__qualification_group_вторая,0.0
+cat__speciality_физической культуры,0.0
+cat__speciality_французского языка,0.0
+cat__speciality_химии,0.0
+cat__speciality_не указано,0.0
+cat__qualification_group_первая,0.0
+cat__district_восточный округ,0.0
+cat__district_западный округ,0.0
+cat__district_инновационный округ,0.0
+cat__district_не указано,0.0
+cat__district_северный округ,0.0
+cat__speciality_немецкого языка,0.0
+cat__speciality_литературы,0.0
+cat__speciality_начальных классов,0.0
+cat__speciality_алгебры,0.0
+num__experience_other,0.0
+num__n_subjects,0.0
+num__max_parallel,0.0
+num__buildings_num,0.0
+bin__sex,0.0
+bin__has_degree,0.0
+bin__school_missing,0.0
+cat__position_group_педагог,0.0
+cat__position_group_прочий персонал,0.0
+cat__position_group_руководитель,0.0
+cat__speciality_английского языка,0.0
+cat__speciality_музыки,0.0
+cat__speciality_биологии,0.0
+cat__speciality_географии,0.0
+cat__speciality_геометрии,0.0
+cat__speciality_группы полного дня,0.0
+cat__speciality_группы продленного дня,0.0
+cat__speciality_изобразительного искусства,0.0
+cat__speciality_информатики,0.0
+cat__speciality_испанского языка,0.0
+cat__speciality_истории,0.0
+cat__speciality_математики,0.0
+cat__district_южный округ,0.0

@@ -1,0 +1,11 @@
+algorithm,TN,FP,FN,TP
+KNN,14606,1060,1792,341
+Decision Tree,8732,6934,584,1549
+Logistic Regression,9805,5861,670,1463
+SVM,9881,5785,742,1391
+Random Forest,10371,5295,720,1413
+AdaBoost,15642,24,2118,15
+Stacking,9970,5696,660,1473
+Stacking | без балансировки,15467,199,1984,149
+Stacking | class_weight,9970,5696,660,1473
+Stacking | SMOTENC,15666,0,2133,0

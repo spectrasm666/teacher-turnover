@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "teachers": 428140,
+    "education": 302719,
+    "courses": 65733,
+    "schools": 266
+  },
+  "profiles_total": 53999,
+  "ambiguous_profiles": 1,
+  "negative_other_rows": 1076,
+  "invalid_course_rows": 0,
+  "missing_school_profiles": 1277,
+  "reappeared_2024": 486,
+  "train_n": 17832,
+  "test_n": 17799,
+  "train_out": 2469,
+  "test_out": 2133,
+  "n_features": 22,
+  "n_school": 459
+}

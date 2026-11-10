@@ -1,0 +1,22 @@
+{
+  "selected_by_cv": "Tree RS",
+  "GS": {
+    "best_params": {
+      "clf__class_weight": "balanced",
+      "clf__max_depth": 6,
+      "clf__min_samples_leaf": 20,
+      "clf__min_samples_split": 2
+    },
+    "cv_F2": 0.4482970070783489
+  },
+  "RS": {
+    "best_params": {
+      "clf__class_weight": "balanced",
+      "clf__criterion": "entropy",
+      "clf__max_depth": 4,
+      "clf__min_samples_leaf": 66,
+      "clf__min_samples_split": 36
+    },
+    "cv_F2": 0.46164634755537104
+  }
+}

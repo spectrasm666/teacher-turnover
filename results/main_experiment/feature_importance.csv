@@ -1,0 +1,296 @@
+algorithm,feature,importance,method
+Decision Tree,num__age,0.08260017811493746,impurity
+Decision Tree,num__experience_ped,0.26000357358696774,impurity
+Decision Tree,num__log_n_subjects,0.01706272319839358,impurity
+Decision Tree,num__experience_other,0.0023550439364708625,impurity
+Decision Tree,num__years_since_category,0.0,impurity
+Decision Tree,num__log_n_programs,0.015971548194156537,impurity
+Decision Tree,num__log_total_hours,0.4903757365798853,impurity
+Decision Tree,num__min_parallel,0.002047552158358529,impurity
+Decision Tree,num__max_parallel,0.022325543244688145,impurity
+Decision Tree,num__n_parallels,0.019878776094647933,impurity
+Decision Tree,num__qualification_rank,0.014336297079565203,impurity
+Decision Tree,binary__sex,0.001674945482978071,impurity
+Decision Tree,binary__class_manager,0.04466604918183755,impurity
+Decision Tree,binary__has_degree,0.003700271077131001,impurity
+Decision Tree,binary__category_recorded,0.004822798522597728,impurity
+Decision Tree,binary__category_date_missing,0.0,impurity
+Decision Tree,binary__has_education_record,0.0,impurity
+Decision Tree,binary__has_course_record,0.0,impurity
+Decision Tree,binary__has_pp,0.0,impurity
+Decision Tree,cat__position_group_педагог,0.0,impurity
+Decision Tree,cat__position_group_прочий персонал,0.0,impurity
+Decision Tree,cat__position_group_руководитель,0.0,impurity
+Decision Tree,cat__speciality_алгебры,0.0,impurity
+Decision Tree,cat__speciality_английского языка,0.0,impurity
+Decision Tree,cat__speciality_биологии,0.0,impurity
+Decision Tree,cat__speciality_географии,0.0,impurity
+Decision Tree,cat__speciality_геометрии,0.0,impurity
+Decision Tree,cat__speciality_группы полного дня,0.0,impurity
+Decision Tree,cat__speciality_группы продленного дня,0.0,impurity
+Decision Tree,cat__speciality_изобразительного искусства,0.0,impurity
+Decision Tree,cat__speciality_информатики,0.0,impurity
+Decision Tree,cat__speciality_испанского языка,0.0,impurity
+Decision Tree,cat__speciality_истории,0.0,impurity
+Decision Tree,cat__speciality_литературы,0.0,impurity
+Decision Tree,cat__speciality_математики,0.0,impurity
+Decision Tree,cat__speciality_музыки,0.0,impurity
+Decision Tree,cat__speciality_начальных классов,0.0,impurity
+Decision Tree,cat__speciality_не указано,0.0,impurity
+Decision Tree,cat__speciality_немецкого языка,0.0,impurity
+Decision Tree,cat__speciality_обществознания,0.0,impurity
+Decision Tree,cat__speciality_по комплексной безопасности,0.0,impurity
+Decision Tree,cat__speciality_по контролю качества образования,0.0,impurity
+Decision Tree,"cat__speciality_по содержанию образования, конвергенции образовательных программ",0.0,impurity
+Decision Tree,"cat__speciality_по социализации, воспитанию и безопасности обучающихся",0.0,impurity
+Decision Tree,cat__speciality_по управлению ресурсами,0.0,impurity
+Decision Tree,cat__speciality_права,0.0,impurity
+Decision Tree,cat__speciality_русского языка,0.0,impurity
+Decision Tree,cat__speciality_технологии,0.0,impurity
+Decision Tree,cat__speciality_физики,0.0,impurity
+Decision Tree,cat__speciality_физической культуры,0.0,impurity
+Decision Tree,cat__speciality_французского языка,0.0,impurity
+Decision Tree,cat__speciality_химии,0.0,impurity
+Decision Tree,cat__education_level_ДПО,0.0,impurity
+Decision Tree,cat__education_level_аспирантура,0.0,impurity
+Decision Tree,cat__education_level_высшее,0.01817896354738437,impurity
+Decision Tree,cat__education_level_не указано,0.0,impurity
+Decision Tree,cat__education_level_общее,0.0,impurity
+Decision Tree,cat__education_level_прочее,0.0,impurity
+Decision Tree,cat__education_level_среднее профессиональное,0.0,impurity
+Logistic Regression,std__age,0.027651673905305815,absolute_coefficient
+Logistic Regression,std__experience_ped,0.22674449561998974,absolute_coefficient
+Logistic Regression,std__log_n_subjects,0.023365237926848904,absolute_coefficient
+Logistic Regression,rob__experience_other,0.014326311063891636,absolute_coefficient
+Logistic Regression,rob__years_since_category,0.022019508513964427,absolute_coefficient
+Logistic Regression,rob__log_n_programs,0.4786376119797115,absolute_coefficient
+Logistic Regression,rob__log_total_hours,0.07980584284992098,absolute_coefficient
+Logistic Regression,minmax__min_parallel,0.5279414798862938,absolute_coefficient
+Logistic Regression,minmax__max_parallel,0.026985599988433372,absolute_coefficient
+Logistic Regression,minmax__n_parallels,0.12352134814018369,absolute_coefficient
+Logistic Regression,minmax__qualification_rank,0.7851190768643509,absolute_coefficient
+Logistic Regression,binary__sex,0.08607848077716995,absolute_coefficient
+Logistic Regression,binary__class_manager,0.3809767150165716,absolute_coefficient
+Logistic Regression,binary__has_degree,0.09294216622170902,absolute_coefficient
+Logistic Regression,binary__category_recorded,0.270727584298234,absolute_coefficient
+Logistic Regression,binary__category_date_missing,0.05066871486387186,absolute_coefficient
+Logistic Regression,binary__has_education_record,0.19274691047296594,absolute_coefficient
+Logistic Regression,binary__has_course_record,0.3407999995482395,absolute_coefficient
+Logistic Regression,binary__has_pp,0.04779175459870858,absolute_coefficient
+Logistic Regression,cat__position_group_педагог,0.1174040357309905,absolute_coefficient
+Logistic Regression,cat__position_group_прочий персонал,0.16190561995907538,absolute_coefficient
+Logistic Regression,cat__position_group_руководитель,0.03689218357896626,absolute_coefficient
+Logistic Regression,cat__speciality_алгебры,0.05084375369821867,absolute_coefficient
+Logistic Regression,cat__speciality_английского языка,0.0754844624153706,absolute_coefficient
+Logistic Regression,cat__speciality_биологии,0.2427440459998035,absolute_coefficient
+Logistic Regression,cat__speciality_географии,0.010778244643321562,absolute_coefficient
+Logistic Regression,cat__speciality_геометрии,0.02992219431797451,absolute_coefficient
+Logistic Regression,cat__speciality_группы полного дня,0.03048319405779747,absolute_coefficient
+Logistic Regression,cat__speciality_группы продленного дня,0.044939498212794554,absolute_coefficient
+Logistic Regression,cat__speciality_изобразительного искусства,0.05200578792384035,absolute_coefficient
+Logistic Regression,cat__speciality_информатики,0.41902039038184774,absolute_coefficient
+Logistic Regression,cat__speciality_испанского языка,0.018503875330006175,absolute_coefficient
+Logistic Regression,cat__speciality_истории,0.17725359081440914,absolute_coefficient
+Logistic Regression,cat__speciality_литературы,0.01379979282377474,absolute_coefficient
+Logistic Regression,cat__speciality_математики,0.28760083415147,absolute_coefficient
+Logistic Regression,cat__speciality_музыки,0.2640898610158407,absolute_coefficient
+Logistic Regression,cat__speciality_начальных классов,0.10735503255407951,absolute_coefficient
+Logistic Regression,cat__speciality_не указано,0.11104416463426733,absolute_coefficient
+Logistic Regression,cat__speciality_немецкого языка,0.006151535896546457,absolute_coefficient
+Logistic Regression,cat__speciality_обществознания,0.10757811200086463,absolute_coefficient
+Logistic Regression,cat__speciality_по комплексной безопасности,0.044659616806152706,absolute_coefficient
+Logistic Regression,cat__speciality_по контролю качества образования,0.05181188754401591,absolute_coefficient
+Logistic Regression,"cat__speciality_по содержанию образования, конвергенции образовательных программ",0.036409372026778346,absolute_coefficient
+Logistic Regression,"cat__speciality_по социализации, воспитанию и безопасности обучающихся",0.05038491154013857,absolute_coefficient
+Logistic Regression,cat__speciality_по управлению ресурсами,0.01477672034029499,absolute_coefficient
+Logistic Regression,cat__speciality_права,0.0378443694354554,absolute_coefficient
+Logistic Regression,cat__speciality_русского языка,0.02077458617783275,absolute_coefficient
+Logistic Regression,cat__speciality_технологии,0.1069139667337055,absolute_coefficient
+Logistic Regression,cat__speciality_физики,0.108790880992304,absolute_coefficient
+Logistic Regression,cat__speciality_физической культуры,0.3939742721426676,absolute_coefficient
+Logistic Regression,cat__speciality_французского языка,0.1337604501281383,absolute_coefficient
+Logistic Regression,cat__speciality_химии,0.23954215427912204,absolute_coefficient
+Logistic Regression,cat__education_level_ДПО,0.8548345713410186,absolute_coefficient
+Logistic Regression,cat__education_level_аспирантура,0.25183819509677596,absolute_coefficient
+Logistic Regression,cat__education_level_высшее,0.3154843202598805,absolute_coefficient
+Logistic Regression,cat__education_level_не указано,0.27414067828001687,absolute_coefficient
+Logistic Regression,cat__education_level_общее,0.23985731260262855,absolute_coefficient
+Logistic Regression,cat__education_level_прочее,0.031934278292615165,absolute_coefficient
+Logistic Regression,cat__education_level_среднее профессиональное,0.2084673755620804,absolute_coefficient
+SVM,std__age,0.014141295889462342,absolute_coefficient
+SVM,std__experience_ped,0.09958648173153105,absolute_coefficient
+SVM,std__log_n_subjects,0.009641378157593077,absolute_coefficient
+SVM,rob__experience_other,0.004889262051732497,absolute_coefficient
+SVM,rob__years_since_category,0.009107250563128937,absolute_coefficient
+SVM,rob__log_n_programs,0.20320331597729613,absolute_coefficient
+SVM,rob__log_total_hours,0.04620317803172413,absolute_coefficient
+SVM,minmax__min_parallel,0.27112811448377816,absolute_coefficient
+SVM,minmax__max_parallel,0.03597147511642669,absolute_coefficient
+SVM,minmax__n_parallels,0.017912947971225383,absolute_coefficient
+SVM,minmax__qualification_rank,0.41180342746059057,absolute_coefficient
+SVM,binary__sex,0.04383070178883706,absolute_coefficient
+SVM,binary__class_manager,0.17193894880247448,absolute_coefficient
+SVM,binary__has_degree,0.043999552478509826,absolute_coefficient
+SVM,binary__category_recorded,0.1763022245857967,absolute_coefficient
+SVM,binary__category_date_missing,0.024484768395616523,absolute_coefficient
+SVM,binary__has_education_record,0.1050524356553894,absolute_coefficient
+SVM,binary__has_course_record,0.1691899506871891,absolute_coefficient
+SVM,binary__has_pp,0.08098786659755838,absolute_coefficient
+SVM,cat__position_group_педагог,0.030365784295570613,absolute_coefficient
+SVM,cat__position_group_прочий персонал,0.035607451463514087,absolute_coefficient
+SVM,cat__position_group_руководитель,0.040544516373596885,absolute_coefficient
+SVM,cat__speciality_алгебры,0.14969682598978276,absolute_coefficient
+SVM,cat__speciality_английского языка,0.033380836067355736,absolute_coefficient
+SVM,cat__speciality_биологии,0.25814138876259907,absolute_coefficient
+SVM,cat__speciality_географии,0.0453316915327337,absolute_coefficient
+SVM,cat__speciality_геометрии,0.09955168550347744,absolute_coefficient
+SVM,cat__speciality_группы полного дня,0.09950648581200187,absolute_coefficient
+SVM,cat__speciality_группы продленного дня,0.15245585413141632,absolute_coefficient
+SVM,cat__speciality_изобразительного искусства,0.12676273455314402,absolute_coefficient
+SVM,cat__speciality_информатики,0.5511374245463861,absolute_coefficient
+SVM,cat__speciality_испанского языка,0.024284847024161525,absolute_coefficient
+SVM,cat__speciality_истории,0.24336142288336648,absolute_coefficient
+SVM,cat__speciality_литературы,0.04158682542425513,absolute_coefficient
+SVM,cat__speciality_математики,0.2753691148418678,absolute_coefficient
+SVM,cat__speciality_музыки,0.40924741071623366,absolute_coefficient
+SVM,cat__speciality_начальных классов,0.016432879437068185,absolute_coefficient
+SVM,cat__speciality_не указано,0.13077272771130893,absolute_coefficient
+SVM,cat__speciality_немецкого языка,0.06116733855045087,absolute_coefficient
+SVM,cat__speciality_обществознания,0.2839405586906327,absolute_coefficient
+SVM,cat__speciality_по комплексной безопасности,0.1234118026455684,absolute_coefficient
+SVM,cat__speciality_по контролю качества образования,0.14785542494886006,absolute_coefficient
+SVM,"cat__speciality_по содержанию образования, конвергенции образовательных программ",0.11688514516110714,absolute_coefficient
+SVM,"cat__speciality_по социализации, воспитанию и безопасности обучающихся",0.18259018633568364,absolute_coefficient
+SVM,cat__speciality_по управлению ресурсами,0.04479306898481404,absolute_coefficient
+SVM,cat__speciality_права,0.12462342295787636,absolute_coefficient
+SVM,cat__speciality_русского языка,0.09876720499224467,absolute_coefficient
+SVM,cat__speciality_технологии,0.2613664322381916,absolute_coefficient
+SVM,cat__speciality_физики,0.037737306670888635,absolute_coefficient
+SVM,cat__speciality_физической культуры,0.40002982317984936,absolute_coefficient
+SVM,cat__speciality_французского языка,0.32338350706472,absolute_coefficient
+SVM,cat__speciality_химии,0.4032367524106326,absolute_coefficient
+SVM,cat__education_level_ДПО,0.4640072622273929,absolute_coefficient
+SVM,cat__education_level_аспирантура,0.15896180143513422,absolute_coefficient
+SVM,cat__education_level_высшее,0.05219098340129954,absolute_coefficient
+SVM,cat__education_level_не указано,0.15083861919654906,absolute_coefficient
+SVM,cat__education_level_общее,0.24732914625324448,absolute_coefficient
+SVM,cat__education_level_прочее,0.10409257074521425,absolute_coefficient
+SVM,cat__education_level_среднее профессиональное,0.006485196048338443,absolute_coefficient
+Random Forest,num__age,0.11650978474044502,impurity
+Random Forest,num__experience_ped,0.12935886341528557,impurity
+Random Forest,num__log_n_subjects,0.0424689603046544,impurity
+Random Forest,num__experience_other,0.039658389885426776,impurity
+Random Forest,num__years_since_category,0.022977043064199166,impurity
+Random Forest,num__log_n_programs,0.12699838667280997,impurity
+Random Forest,num__log_total_hours,0.15330957548580762,impurity
+Random Forest,num__min_parallel,0.038163689207572626,impurity
+Random Forest,num__max_parallel,0.04413647148937843,impurity
+Random Forest,num__n_parallels,0.031244438160524513,impurity
+Random Forest,num__qualification_rank,0.04367640199599595,impurity
+Random Forest,binary__sex,0.007105943238911252,impurity
+Random Forest,binary__class_manager,0.04280021977999185,impurity
+Random Forest,binary__has_degree,0.001197325424965718,impurity
+Random Forest,binary__category_recorded,0.026631665186053838,impurity
+Random Forest,binary__category_date_missing,0.004240584217431588,impurity
+Random Forest,binary__has_education_record,0.0040124858607561995,impurity
+Random Forest,binary__has_course_record,0.08607147246856191,impurity
+Random Forest,binary__has_pp,0.0,impurity
+Random Forest,cat__position_group_педагог,0.007721773615452597,impurity
+Random Forest,cat__position_group_прочий персонал,0.0027058137712179095,impurity
+Random Forest,cat__position_group_руководитель,0.001978106824101253,impurity
+Random Forest,cat__speciality_алгебры,0.0,impurity
+Random Forest,cat__speciality_английского языка,0.00012314697858322615,impurity
+Random Forest,cat__speciality_биологии,0.0,impurity
+Random Forest,cat__speciality_географии,0.0,impurity
+Random Forest,cat__speciality_геометрии,0.0,impurity
+Random Forest,cat__speciality_группы полного дня,0.0,impurity
+Random Forest,cat__speciality_группы продленного дня,0.0,impurity
+Random Forest,cat__speciality_изобразительного искусства,0.0,impurity
+Random Forest,cat__speciality_информатики,0.0,impurity
+Random Forest,cat__speciality_испанского языка,0.0,impurity
+Random Forest,cat__speciality_истории,5.674874949819033e-07,impurity
+Random Forest,cat__speciality_литературы,0.0,impurity
+Random Forest,cat__speciality_математики,0.00013098028603436077,impurity
+Random Forest,cat__speciality_музыки,0.0,impurity
+Random Forest,cat__speciality_начальных классов,0.00023372239622645213,impurity
+Random Forest,cat__speciality_не указано,0.0015328630218286613,impurity
+Random Forest,cat__speciality_немецкого языка,0.0,impurity
+Random Forest,cat__speciality_обществознания,0.0,impurity
+Random Forest,cat__speciality_по комплексной безопасности,0.0,impurity
+Random Forest,cat__speciality_по контролю качества образования,0.0,impurity
+Random Forest,"cat__speciality_по содержанию образования, конвергенции образовательных программ",0.0,impurity
+Random Forest,"cat__speciality_по социализации, воспитанию и безопасности обучающихся",0.0,impurity
+Random Forest,cat__speciality_по управлению ресурсами,0.0,impurity
+Random Forest,cat__speciality_права,0.0,impurity
+Random Forest,cat__speciality_русского языка,4.924760698298103e-05,impurity
+Random Forest,cat__speciality_технологии,0.0,impurity
+Random Forest,cat__speciality_физики,0.0,impurity
+Random Forest,cat__speciality_физической культуры,0.0,impurity
+Random Forest,cat__speciality_французского языка,0.0,impurity
+Random Forest,cat__speciality_химии,0.0,impurity
+Random Forest,cat__education_level_ДПО,0.006432567598479283,impurity
+Random Forest,cat__education_level_аспирантура,0.0,impurity
+Random Forest,cat__education_level_высшее,0.01216151120538853,impurity
+Random Forest,cat__education_level_не указано,0.004158203834254251,impurity
+Random Forest,cat__education_level_общее,0.0,impurity
+Random Forest,cat__education_level_прочее,0.0,impurity
+Random Forest,cat__education_level_среднее профессиональное,0.0022097947751832043,impurity
+AdaBoost,num__age,0.07079922096454627,impurity
+AdaBoost,num__experience_ped,0.07443575591127743,impurity
+AdaBoost,num__log_n_subjects,0.0,impurity
+AdaBoost,num__experience_other,0.0,impurity
+AdaBoost,num__years_since_category,0.0,impurity
+AdaBoost,num__log_n_programs,0.2977777980203866,impurity
+AdaBoost,num__log_total_hours,0.14012503062504847,impurity
+AdaBoost,num__min_parallel,0.012049307442960544,impurity
+AdaBoost,num__max_parallel,0.014392435119373614,impurity
+AdaBoost,num__n_parallels,0.007569521892769236,impurity
+AdaBoost,num__qualification_rank,0.028223330914180614,impurity
+AdaBoost,binary__sex,0.0,impurity
+AdaBoost,binary__class_manager,0.030428432708428998,impurity
+AdaBoost,binary__has_degree,0.0,impurity
+AdaBoost,binary__category_recorded,0.0,impurity
+AdaBoost,binary__category_date_missing,0.0,impurity
+AdaBoost,binary__has_education_record,0.024529814026185603,impurity
+AdaBoost,binary__has_course_record,0.0962075257144085,impurity
+AdaBoost,binary__has_pp,0.0,impurity
+AdaBoost,cat__position_group_педагог,0.02272113623803834,impurity
+AdaBoost,cat__position_group_прочий персонал,0.0,impurity
+AdaBoost,cat__position_group_руководитель,0.0,impurity
+AdaBoost,cat__speciality_алгебры,0.0,impurity
+AdaBoost,cat__speciality_английского языка,0.0,impurity
+AdaBoost,cat__speciality_биологии,0.0,impurity
+AdaBoost,cat__speciality_географии,0.0,impurity
+AdaBoost,cat__speciality_геометрии,0.0,impurity
+AdaBoost,cat__speciality_группы полного дня,0.0,impurity
+AdaBoost,cat__speciality_группы продленного дня,0.0,impurity
+AdaBoost,cat__speciality_изобразительного искусства,0.0,impurity
+AdaBoost,cat__speciality_информатики,0.0,impurity
+AdaBoost,cat__speciality_испанского языка,0.0,impurity
+AdaBoost,cat__speciality_истории,0.0,impurity
+AdaBoost,cat__speciality_литературы,0.0,impurity
+AdaBoost,cat__speciality_математики,0.0,impurity
+AdaBoost,cat__speciality_музыки,0.0,impurity
+AdaBoost,cat__speciality_начальных классов,0.0,impurity
+AdaBoost,cat__speciality_не указано,0.0,impurity
+AdaBoost,cat__speciality_немецкого языка,0.0,impurity
+AdaBoost,cat__speciality_обществознания,0.0,impurity
+AdaBoost,cat__speciality_по комплексной безопасности,0.0,impurity
+AdaBoost,cat__speciality_по контролю качества образования,0.0,impurity
+AdaBoost,"cat__speciality_по содержанию образования, конвергенции образовательных программ",0.0,impurity
+AdaBoost,"cat__speciality_по социализации, воспитанию и безопасности обучающихся",0.0,impurity
+AdaBoost,cat__speciality_по управлению ресурсами,0.0,impurity
+AdaBoost,cat__speciality_права,0.0,impurity
+AdaBoost,cat__speciality_русского языка,0.0,impurity
+AdaBoost,cat__speciality_технологии,0.0,impurity
+AdaBoost,cat__speciality_физики,0.0,impurity
+AdaBoost,cat__speciality_физической культуры,0.0,impurity
+AdaBoost,cat__speciality_французского языка,0.0,impurity
+AdaBoost,cat__speciality_химии,0.0,impurity
+AdaBoost,cat__education_level_ДПО,0.15971382974672585,impurity
+AdaBoost,cat__education_level_аспирантура,0.0,impurity
+AdaBoost,cat__education_level_высшее,0.00383107898234171,impurity
+AdaBoost,cat__education_level_не указано,0.01719578169332827,impurity
+AdaBoost,cat__education_level_общее,0.0,impurity
+AdaBoost,cat__education_level_прочее,0.0,impurity
+AdaBoost,cat__education_level_среднее профессиональное,0.0,impurity
