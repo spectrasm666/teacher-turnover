@@ -18,7 +18,7 @@ balanced accuracy 0.665, ROC-AUC 0.724.
 - [Выполненный ноутбук ДЗ 9, часть 1](notebooks/homework/week09_part1.ipynb).
 - [Результаты и сравнение до/после](results/homework09_part1/RESULTS.md).
 
-Презентация и сценарий ниже пока относятся к ДЗ 8 и не обновлены по новым расчётам.
+Презентация и сценарий обновлены по результатам ДЗ 9. Регламент: пять минут, три человека. В папке выступления оставлена одна актуальная версия.
 Часть 2 ДЗ 9 (глава статьи) остаётся отдельной задачей.
 
 ## С чего начать
@@ -26,13 +26,10 @@ balanced accuracy 0.665, ROC-AUC 0.724.
 | Что хочу понять | Что открыть |
 | --- | --- |
 | Что уже готово | [Статус проекта](docs/PROJECT_STATUS.md) |
-| Как ответить на вопросы преподавателя | [Пять ответов и разбор](docs/seminar10/answers.md) |
 | Что говорить каждому | [Сценарий на пять минут](docs/seminar10/speaker_notes.md) |
-| Презентация для LMS | [PowerPoint](docs/seminar10/seminar10_teacher_turnover.pptx) |
-| Содержание слайдов | [План шести слайдов](docs/seminar10/slides.md) |
-| Значения терминов | [Краткая памятка](docs/seminar10/quick_reference.md) |
-| Как получены цифры | [Основной ноутбук](notebooks/research/main_experiment.ipynb) |
-| Точные показатели | [Метрики](results/main_experiment/models_test.csv) |
+| Презентация для LMS | [PDF](docs/seminar10/seminar10_teacher_turnover.pdf) / [PowerPoint](docs/seminar10/seminar10_teacher_turnover.pptx) |
+| Как получены цифры | [ДЗ 9: подбор трёх моделей](notebooks/homework/week09_part1.ipynb) |
+| Точные показатели | [Метрики ДЗ 9](results/homework09_part1/metrics_test.csv) |
 | Как повторить расчёты | [Инструкция запуска](docs/REPRODUCING.md) |
 
 ## Семинар недели 10
@@ -97,7 +94,7 @@ teacher-turnover/
 ~~~
 
 Результаты исходного ДЗ 8 в results/figures и results/metrics сохранены.
-Для выступления используем results/main_experiment. Код ДЗ сохранён. Старые выводы домашних работ очищены для GitHub, полные оригиналы сохранены локально в archive/original_notebooks_before_github.
+Для выступления используем results/homework09_part1. Важности неизменившегося случайного леса взяты из results/main_experiment/feature_importance.csv. Код ДЗ сохранён. Старые выводы домашних работ очищены для GitHub, полные оригиналы сохранены локально в archive/original_notebooks_before_github.
 
 ## Что ещё не завершено
 

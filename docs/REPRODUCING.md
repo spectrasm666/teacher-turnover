@@ -46,4 +46,4 @@ python scripts/check_results.py
 
 ## ДЗ 9, часть 1
 
-Используйте notebooks/homework/week09_part1.ipynb. Он самостоятельно готовит те же данные и выполняет поиск трёх моделей. Результаты пишутся отдельно в results/homework09_part1. Проверка: `python scripts/check_hw9_results.py`. Код и данные выступления ДЗ 8 при этом не перезаписываются.
+Используйте notebooks/homework/week09_part1.ipynb. Он самостоятельно готовит те же данные и выполняет поиск трёх моделей. Результаты пишутся отдельно в results/homework09_part1. Проверка: `python scripts/check_hw9_results.py`. Результаты ДЗ 8 сохраняются отдельно для сравнения.
