@@ -1,13 +1,23 @@
-# Как ориентироваться в ноутбуках
+# Анализ и код
 
-## Последний расчёт: ДЗ 9, часть 1
+## Основные ноутбуки
 
-[homework/week09_part1.ipynb](homework/week09_part1.ipynb) — выполненный самостоятельный ноутбук: готовит данные из data/raw, настраивает три модели на пяти фолдах, сравнивает до/после и пишет results/homework09_part1. Его можно скачать для сдачи первой части в LMS.
+| Что посмотреть | Ноутбук | Результаты |
+| --- | --- | --- |
+| Подготовка данных и сравнение алгоритмов | [main_experiment.ipynb](research/main_experiment.ipynb) | [Сравнение](../results/main_experiment/) |
+| Подбор и выбор модели | [week09_part1.ipynb](homework/week09_part1.ipynb) | [Оценка моделей](../results/homework09_part1/) |
+| Дерево со школьными признаками | [tree_schools_gs_rs.ipynb](experiments/tree_schools_gs_rs.ipynb) | [Отдельный эксперимент](../results/tree_schools/) |
 
-## Предыдущие этапы
+Для просмотра актуального выбора модели начните со второго ноутбука.
+Каждый основной расчёт самостоятельно готовит данные из `data/raw/`.
 
-- [research/main_experiment.ipynb](research/main_experiment.ipynb) — эксперимент ДЗ 8 и источник прежней презентации. Результаты в results/main_experiment.
-- homework/week04.ipynb, week05.ipynb, week07.ipynb, week08.ipynb — исходные ДЗ. Их старые выводы очищены перед GitHub, полные оригиналы сохранены локально в archive/original_notebooks_before_github. Старые пути в них сохранены.
-- [experiments/tree_schools_gs_rs.ipynb](experiments/tree_schools_gs_rs.ipynb) — отдельное упражнение с деревом и школьными полями. Это другой набор признаков, его результаты не смешиваем с общим сравнением.
+## Учебные материалы
 
-Исходные Excel лежат в одном месте: data/raw. Ноутбуки ДЗ 9 и research самостоятельно находят корень проекта. Определение исхода в них единое: отсутствие ID в следующем календарном году.
+| Ноутбук | Содержание |
+| --- | --- |
+| [week04.ipynb](homework/week04.ipynb) | Очистка данных и формирование признаков |
+| [week05.ipynb](homework/week05.ipynb) | Анализ данных и прототип приложения |
+| [week07.ipynb](homework/week07.ipynb) | Кодирование и масштабирование |
+| [week08.ipynb](homework/week08.ipynb) | Исходное сравнение моделей |
+
+[Инструкция запуска](../docs/REPRODUCING.md).
