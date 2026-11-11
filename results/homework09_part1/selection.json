@@ -1,0 +1,15 @@
+{
+  "selected_by_cv": "Stacking",
+  "criterion": "CV mean balanced_accuracy; exact tie: F2, accuracy",
+  "cv_recall_leader": "Stacking",
+  "test_used_for_selection": false,
+  "chosen_parameters": {
+    "rf__clf__min_samples_leaf": 10,
+    "rf__clf__max_depth": null,
+    "lr__clf__C": 1.0,
+    "final_estimator__C": 10.0
+  },
+  "cv_folds": 5,
+  "test_previously_seen_in_hw8": true,
+  "nested_search_cv": false
+}

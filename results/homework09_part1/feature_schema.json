@@ -1,0 +1,49 @@
+{
+  "unit": "один педагог за календарный год",
+  "target": "is_out_next_year = 1: ID отсутствует во всём реестре следующего календарного года",
+  "train_year": 2022,
+  "test_year": 2023,
+  "label_only_year": 2024,
+  "nominal_onehot": [
+    "position_group",
+    "speciality",
+    "education_level"
+  ],
+  "standard_scale": [
+    "age",
+    "experience_ped",
+    "log_n_subjects"
+  ],
+  "robust_scale": [
+    "experience_other",
+    "years_since_category",
+    "log_n_programs",
+    "log_total_hours"
+  ],
+  "minmax_scale": [
+    "min_parallel",
+    "max_parallel",
+    "n_parallels",
+    "qualification_rank"
+  ],
+  "binary": [
+    "sex",
+    "class_manager",
+    "has_degree",
+    "category_recorded",
+    "category_date_missing",
+    "has_education_record",
+    "has_course_record",
+    "has_pp"
+  ],
+  "scaling_note": "Эта группировка для логистической регрессии. Лес и дерево получают те же признаки без масштабирования. Импутация всегда внутри Pipeline.",
+  "not_used": [
+    "id",
+    "year",
+    "school_num",
+    "district",
+    "buildings_num",
+    "students_num"
+  ],
+  "source_hw_pdf_sha256": "e5b407fab7126ca65dc9a89f8a29e6c49ca2ed24c429b54c28ab69f389dade8c"
+}

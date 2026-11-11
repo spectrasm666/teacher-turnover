@@ -1,0 +1,7 @@
+model,stage,TN,FP,FN,TP
+Logistic Regression,before,9805,5861,670,1463
+Logistic Regression,after,10282,5384,734,1399
+Random Forest,before,10371,5295,720,1413
+Random Forest,after,10371,5295,720,1413
+Stacking,before,9970,5696,660,1473
+Stacking,after,9505,6161,592,1541

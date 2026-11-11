@@ -1,0 +1,18 @@
+{
+  "Logistic Regression": {
+    "clf__C": 0.01,
+    "clf__fit_intercept": false,
+    "clf__tol": 0.001
+  },
+  "Random Forest": {
+    "clf__max_depth": null,
+    "clf__max_features": "sqrt",
+    "clf__min_samples_leaf": 10
+  },
+  "Stacking": {
+    "rf__clf__min_samples_leaf": 10,
+    "rf__clf__max_depth": null,
+    "lr__clf__C": 1.0,
+    "final_estimator__C": 10.0
+  }
+}
