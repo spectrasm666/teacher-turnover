@@ -1,0 +1,18 @@
+{
+  "Педагоги.xlsx": {
+    "bytes": 28759439,
+    "sha256": "3eb9dac54a1ae988caddf4bf6560068a10d9e9dbbde44fd9d3a89149b7af9f00"
+  },
+  "Образование.xlsx": {
+    "bytes": 13723471,
+    "sha256": "3736be4405f71d160db4939d22fe0b6654bd1e08a6ede463220514dd9a4fb393"
+  },
+  "ПК-ПП.xlsx": {
+    "bytes": 4037323,
+    "sha256": "5a5f3f1ff1074bad4d8e1b8612f2e2fb0f3de98d1df02c8831a42a1f3ac8f2ad"
+  },
+  "Школы.xlsx": {
+    "bytes": 11248,
+    "sha256": "fc041fe1db068098400ac0c24cb0681d9b2fa75ca59320da686387a564a55275"
+  }
+}

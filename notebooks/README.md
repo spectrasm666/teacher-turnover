@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | Подготовка данных и сравнение алгоритмов | [main_experiment.ipynb](research/main_experiment.ipynb) | [Сравнение](../results/main_experiment/) |
 | Подбор и выбор модели | [week09_part1.ipynb](homework/week09_part1.ipynb) | [Оценка моделей](../results/homework09_part1/) |
+| Обогащение признаков образования | [week11_education_enrichment.ipynb](homework/week11_education_enrichment.ipynb) | [Сравнение](../results/homework11/RESULTS.md) |
 | Дерево со школьными признаками | [tree_schools_gs_rs.ipynb](experiments/tree_schools_gs_rs.ipynb) | [Отдельный эксперимент](../results/tree_schools/) |
 
 Для просмотра актуального выбора модели начните со второго ноутбука.

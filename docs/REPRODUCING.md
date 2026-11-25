@@ -27,6 +27,7 @@ python -m ipykernel install --user --name teacher-turnover --display-name "Teach
 | --- | --- | --- |
 | Сравнение алгоритмов | [main_experiment.ipynb](../notebooks/research/main_experiment.ipynb) | [main_experiment](../results/main_experiment/) |
 | Подбор трёх моделей | [week09_part1.ipynb](../notebooks/homework/week09_part1.ipynb) | [homework09_part1](../results/homework09_part1/) |
+| Обогащение признаков образования | [week11_education_enrichment.ipynb](../notebooks/homework/week11_education_enrichment.ipynb) | [homework11](../results/homework11/RESULTS.md) |
 | Эксперимент со школьными признаками | [tree_schools_gs_rs.ipynb](../notebooks/experiments/tree_schools_gs_rs.ipynb) | [tree_schools](../results/tree_schools/) |
 
 Набор школьных признаков в отдельном эксперименте отличается от основного анализа.

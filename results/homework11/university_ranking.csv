@@ -1,0 +1,9 @@
+rank,university,aliases_regex,year,source
+1,МГУ имени М.В. Ломоносова,мгу|московский государственный университет имени м\.?\s*в\.?\s*ломоносова|мгу им\.? м\.?\s*в\.?\s*ломоносова,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
+2,МФТИ,мфти|московский физико-технический институт,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
+5,НИУ ВШЭ,ниу вшэ|вшэ|высшая школа экономики|национальный исследовательский университет высшая школа экономики,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
+6,МГТУ имени Н.Э. Баумана,мгту им\.? н\.?\s*э\.?\s*баумана|московский государственный технический университет имени н\.?\s*э\.?\s*баумана,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
+19,РУДН,рудн|российский университет дружбы народов(?: имени патриса лумумбы)?,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
+35,МПГУ,мпгу|московский педагогический государственный университет,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
+64,МГПУ,мгпу|московский городской педагогический университет,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
+85,МГППУ,мгппу|московский государственный психолого-педагогический университет,2022,https://raex-rr.com/education/russian_universities/top-100_universities/2022/
