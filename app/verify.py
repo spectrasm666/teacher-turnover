@@ -84,3 +84,17 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+if __name__ == '__main__':
+    data = pd.read_csv(APP_DIR / 'data/features.csv')
+    assert len(data)==53999 and not data.duplicated(['year','id']).any()
+    for year,n,absent in [(2022,17832,2469),(2023,17799,2133)]:
+        subset=data[data.year==year]
+        present=subset.id.isin(data.loc[data.year==year+1,'id'])
+        assert len(subset)==n and (~present).sum()==absent
+        assert (present==subset.status.eq('Есть в следующем году')).all()
+    assert data.loc[data.year==2024,'status'].eq('Нет данных').all()
+    for change in [dict(speciality='учитель'),dict(qualification_rank=10),dict(n_parallels=9),
+                   dict(max_parallel=50),dict(n_programs=10,total_hours=1)]:
+        assert validate_profile({**example_profile(),**change})
+    print('OK: 53 999 профилей, статусы обоих переходов и ограничения формы.')

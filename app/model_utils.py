@@ -4,6 +4,9 @@
 предметов, числу программ и суммарным часам (как в feature_schema.json).
 """
 import math
+import json
+from pathlib import Path
+SCHEMA = json.loads(Path(__file__).with_name('schema.json').read_text(encoding='utf-8'))
 
 import pandas as pd
 
@@ -57,10 +60,21 @@ def validate_profile(profile):
     if errors:
         return errors
 
-    if not 18 <= profile['age'] <= 100:
-        errors.append('Возраст должен быть от 18 до 100 лет.')
-    if profile['experience_ped'] > profile['age'] - 14:
-        errors.append('Педагогический стаж не может превышать возраст за вычетом 14 лет.')
+    for k, (lo, hi) in SCHEMA['bounds_2022'].items():
+        if not lo <= profile[k] <= hi:
+            errors.append(f'{k} вне диапазона обучения {lo}–{hi}.')
+    for k, values in SCHEMA['categories'].items():
+        if profile.get(k) not in values:
+            errors.append(f'Выберите известное значение для {k}.')
+    span = profile['max_parallel'] - profile['min_parallel'] + 1
+    if not (min(2, span) <= profile['n_parallels'] <= span):
+        errors.append('Проверьте число параллелей между младшим и старшим классом.')
+    if profile['n_programs'] > profile['total_hours']:
+        errors.append('На каждую программу нужен хотя бы один час.')
+    if bool(profile['qualification_rank']) != bool(profile['category_recorded']):
+        errors.append('Проверьте наличие категории.')
+    if profile['experience_ped'] + profile['experience_other'] > profile['age'] - 14:
+        errors.append('Проверьте общий стаж с учётом возраста.')
     if profile['min_parallel'] > profile['max_parallel']:
         errors.append('Минимум параллелей не может быть больше максимума.')
     if profile['n_subjects'] < 1:
@@ -94,7 +108,9 @@ def build_model_row(profile):
     """Собирает одну строку признаков в порядке MODEL_FEATURES."""
     row = {}
     for name in MODEL_FEATURES:
-        if name in LOG1P_SOURCES:
+        if name == 'years_since_category' and profile['category_date_missing']:
+            row[name] = float('nan')
+        elif name in LOG1P_SOURCES:
             raw = float(profile[LOG1P_SOURCES[name]])
             row[name] = math.log1p(raw)
         elif name in BINARY_FIELDS:

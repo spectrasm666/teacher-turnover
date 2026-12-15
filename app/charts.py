@@ -14,7 +14,6 @@ def _empty_figure(title, message):
     return fig
 
 
-# График 1: сколько педагогов относится к каждому статусу.
 def status_chart(table):
     counts = table['status'].value_counts().reset_index()
     counts.columns = ['Статус', 'Педагогов']
@@ -26,7 +25,6 @@ def status_chart(table):
     return fig
 
 
-# Для каждой школы считаем число педагогов и число отсутствующих.
 def school_summary(table, minimum):
     data = table.copy()
     data['absent'] = data['status'] == 'Нет в следующем году'
@@ -37,7 +35,6 @@ def school_summary(table, minimum):
     return result.sort_values(['Доля, %', 'Школа'], ascending=[False, True])
 
 
-# График 2: до 15 школ с самой высокой долей отсутствующих.
 def schools_chart(table, minimum=20):
     schools = school_summary(table, minimum).head(15)
     if schools.empty:
@@ -53,7 +50,6 @@ def schools_chart(table, minimum=20):
     return fig
 
 
-# График 3: распределение числа предметов.
 def subjects_chart(table):
     counts = table['n_subjects'].value_counts().sort_index().reset_index()
     counts.columns = ['Предметов', 'Педагогов']
@@ -63,7 +59,6 @@ def subjects_chart(table):
     return fig
 
 
-# График 4: каждая точка показывает группу с одинаковым стажем и числом предметов.
 def experience_chart(table):
     counts = table.groupby(['experience_age_pedagogic', 'n_subjects']).size().reset_index(name='Педагогов')
     counts = counts.rename(columns={'experience_age_pedagogic': 'Стаж, лет', 'n_subjects': 'Предметов'})

@@ -36,3 +36,7 @@ Thumbs.db
 # Course reference files, local archive and migration records.
 /docs/course/
 /archive/
+
+# Private project data and model (do not publish)
+/app/data/features.csv
+/models/*.joblib

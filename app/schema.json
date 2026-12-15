@@ -1,0 +1,145 @@
+{
+  "columns": [
+    "age",
+    "experience_ped",
+    "log_n_subjects",
+    "experience_other",
+    "years_since_category",
+    "log_n_programs",
+    "log_total_hours",
+    "min_parallel",
+    "max_parallel",
+    "n_parallels",
+    "qualification_rank",
+    "sex",
+    "class_manager",
+    "has_degree",
+    "category_recorded",
+    "category_date_missing",
+    "has_education_record",
+    "has_course_record",
+    "has_pp",
+    "position_group",
+    "speciality",
+    "education_level"
+  ],
+  "categories": {
+    "position_group": [
+      "педагог",
+      "прочий персонал",
+      "руководитель"
+    ],
+    "speciality": [
+      "алгебры",
+      "английского языка",
+      "биологии",
+      "географии",
+      "геометрии",
+      "группы полного дня",
+      "группы продленного дня",
+      "изобразительного искусства",
+      "информатики",
+      "испанского языка",
+      "истории",
+      "литературы",
+      "математики",
+      "музыки",
+      "начальных классов",
+      "не указано",
+      "немецкого языка",
+      "обществознания",
+      "по комплексной безопасности",
+      "по контролю качества образования",
+      "по содержанию образования, конвергенции образовательных программ",
+      "по социализации, воспитанию и безопасности обучающихся",
+      "по управлению ресурсами",
+      "права",
+      "русского языка",
+      "технологии",
+      "физики",
+      "физической культуры",
+      "французского языка",
+      "химии"
+    ],
+    "education_level": [
+      "ДПО",
+      "аспирантура",
+      "высшее",
+      "не указано",
+      "общее",
+      "прочее",
+      "среднее профессиональное"
+    ]
+  },
+  "bounds_2022": {
+    "age": [
+      18,
+      88
+    ],
+    "experience_ped": [
+      0,
+      64
+    ],
+    "experience_other": [
+      0,
+      51
+    ],
+    "years_since_category": [
+      0,
+      16
+    ],
+    "n_subjects": [
+      1,
+      21
+    ],
+    "n_programs": [
+      0,
+      13
+    ],
+    "total_hours": [
+      0,
+      486
+    ],
+    "min_parallel": [
+      1,
+      11
+    ],
+    "max_parallel": [
+      1,
+      11
+    ],
+    "n_parallels": [
+      1,
+      11
+    ],
+    "qualification_rank": [
+      0,
+      3
+    ]
+  },
+  "binary": [
+    "sex",
+    "class_manager",
+    "has_degree",
+    "category_recorded",
+    "category_date_missing",
+    "has_education_record",
+    "has_course_record",
+    "has_pp"
+  ],
+  "sex": [
+    "Женский",
+    "Мужской"
+  ],
+  "qualification_rank": [
+    "Нет сведений",
+    "Вторая",
+    "Первая",
+    "Высшая"
+  ],
+  "transform": {
+    "n_subjects": "log_n_subjects",
+    "n_programs": "log_n_programs",
+    "total_hours": "log_total_hours"
+  }
+}
