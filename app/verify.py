@@ -1,0 +1,86 @@
+"""Локальная проверка безопасного примера, формы и загрузки модели.
+
+Запуск из корня проекта: python app/verify.py
+Не требует Streamlit и не обращается к сети.
+"""
+import math
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+APP_DIR = Path(__file__).resolve().parent
+ROOT = APP_DIR.parent
+sys.path.insert(0, str(APP_DIR))
+
+from model_utils import (MODEL_FEATURES, build_model_row, predict_absence_score,
+                         validate_profile)
+
+
+def example_profile():
+    ex = pd.read_csv(APP_DIR / 'example.csv').iloc[0].to_dict()
+    return {
+        'age': int(round(ex['age'])),
+        'experience_ped': int(round(ex['experience_ped'])),
+        'n_subjects': int(round(math.expm1(ex['log_n_subjects']))),
+        'experience_other': int(round(ex['experience_other'])),
+        'years_since_category': int(round(ex['years_since_category'])),
+        'n_programs': int(round(math.expm1(ex['log_n_programs']))),
+        'total_hours': int(round(math.expm1(ex['log_total_hours']))),
+        'min_parallel': int(round(ex['min_parallel'])),
+        'max_parallel': int(round(ex['max_parallel'])),
+        'n_parallels': int(round(ex['n_parallels'])),
+        'qualification_rank': int(round(ex['qualification_rank'])),
+        'sex': int(round(ex['sex'])),
+        'class_manager': bool(ex['class_manager']),
+        'has_degree': bool(ex['has_degree']),
+        'category_recorded': bool(ex['category_recorded']),
+        'category_date_missing': bool(ex['category_date_missing']),
+        'has_education_record': bool(ex['has_education_record']),
+        'has_course_record': bool(ex['has_course_record']),
+        'has_pp': bool(ex['has_pp']),
+        'position_group': str(ex['position_group']),
+        'speciality': str(ex['speciality']),
+        'education_level': str(ex['education_level']),
+    }
+
+
+def main():
+    example = pd.read_csv(APP_DIR / 'example.csv')
+    assert list(example.columns) and set(example.columns) == set(MODEL_FEATURES), \
+        'Набор полей example.csv не совпадает со схемой 22 признаков.'
+    profile = example_profile()
+    assert validate_profile(profile) == [], validate_profile(profile)
+    row = build_model_row(profile)
+    assert list(row.columns) == MODEL_FEATURES
+    for col in ['log_n_subjects', 'log_n_programs', 'log_total_hours']:
+        assert abs(float(row[col].iloc[0]) - float(example[col].iloc[0])) < 1e-12, col
+
+    bad_cases = {
+        'отрицательный возраст': {**profile, 'age': -1},
+        'нулевые программы с часами': {**profile, 'n_programs': 0},
+        'минимум параллелей больше максимума': {**profile, 'min_parallel': 9,
+                                                'max_parallel': 7},
+        'пустая специальность': {**profile, 'speciality': '  '},
+    }
+    for name, bad in bad_cases.items():
+        assert validate_profile(bad), f'Не отклонено: {name}'
+
+    model_path = ROOT / 'models' / 'stacking.joblib'
+    if not model_path.exists():
+        print('OK: пример и валидация формы работают. Модель отсутствует — '
+              'прогноз в приложении корректно отключается.')
+        return
+    import joblib
+    model = joblib.load(model_path)
+    control = model.predict_proba(example.loc[:, model.feature_names_in_])[0,
+              list(model.classes_).index(1)]
+    score, predicted, threshold = predict_absence_score(model, profile)
+    print(f'Контроль: {control:.6f}, через форму: {score:.6f}, '
+          f'класс: {predicted}, порог: {threshold:.2f}')
+    assert abs(control - score) < 1e-12, 'Оценка формы не совпала с контрольной.'
+    print('OK: прогноз совпадает с контрольным.')
+
+
+if __name__ == '__main__':
+    main()
