@@ -1,4 +1,5 @@
 import plotly.express as px
+import numpy as np
 
 
 def _empty_figure(title, message):
@@ -65,5 +66,17 @@ def experience_chart(table):
     fig = px.scatter(counts, x='Стаж, лет', y='Предметов', size='Педагогов',
                      color='Педагогов', color_continuous_scale='Blues', size_max=30,
                      title='Разнообразие предметов и педагогический стаж')
+    # Считаем по отдельным профилям до группировки точек одинакового размера.
+    pairs = table[['experience_age_pedagogic', 'n_subjects']].dropna()
+    if len(pairs) >= 3 and pairs.nunique().min() > 1:
+        x, y = pairs.to_numpy(dtype=float).T
+        slope, intercept = np.polyfit(x, y, 1)
+        ends = np.array([x.min(), x.max()])
+        fig.add_scatter(x=ends, y=intercept + slope * ends, mode='lines',
+                        line=dict(color='#c04e22', width=3), showlegend=False,
+                        name='Линейный тренд')
+        fig.update_layout(title=dict(text=f'Стаж и предметы · r = {np.corrcoef(x, y)[0,1]:.3f}',font_size=16))
+    else:
+        fig.update_layout(title='Недостаточно данных для оценки связи')
     fig.update_layout(height=410, template='plotly_white')
     return fig

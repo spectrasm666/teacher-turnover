@@ -77,6 +77,9 @@ def novice_profile():
     }
 
 
+if not (Path(BASE) / 'data/features.csv').is_file():
+    st.error('Для аналитики нужен файл app/data/features.csv. См. инструкцию в app/README.md.')
+    st.stop()
 features = load_features()
 st.sidebar.title('Кадровая динамика')
 page = st.sidebar.radio('Раздел', ['Главная', 'Кадровая динамика', 'Учебная нагрузка',
@@ -179,6 +182,7 @@ if page == 'Кадровая динамика' or page == 'Учебная наг
         left, right = st.columns(2)
         left.plotly_chart(subjects_chart(filtered), width='stretch')
         right.plotly_chart(experience_chart(filtered), width='stretch')
+        st.caption('Размер точки показывает число педагогов. Линия отражает линейный тренд, r — корреляция Пирсона в выбранном срезе. Связь не доказывает причинность.')
         st.subheader('Группа для дополнительного рассмотрения')
         left, right = st.columns(2)
         novice = left.slider('Стаж не больше, лет', 0, 10, 2)

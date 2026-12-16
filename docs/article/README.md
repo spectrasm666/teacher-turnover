@@ -1,5 +1,7 @@
 # Научная статья
 
+Здесь размещены ранние главы. [Финальная статья](../../deliverables/report/article.pdf).
+
 | Раздел | Просмотр | Редактирование |
 | --- | --- | --- |
 | Аннотация и введение | [Текст](annotation_and_introduction.md) | [Word](annotation_and_introduction.docx) |
