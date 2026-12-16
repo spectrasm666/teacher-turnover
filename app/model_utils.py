@@ -73,6 +73,14 @@ def validate_profile(profile):
         errors.append('На каждую программу нужен хотя бы один час.')
     if bool(profile['qualification_rank']) != bool(profile['category_recorded']):
         errors.append('Проверьте наличие категории.')
+    years = profile['years_since_category']
+    if not profile['category_recorded'] or profile['category_date_missing']:
+        if years != 0:
+            errors.append('Если категории или её даты нет, укажите 0 лет с даты категории.')
+        if not profile['category_recorded'] and not profile['category_date_missing']:
+            errors.append('Без категории отметьте отсутствие даты её присвоения.')
+    elif years > profile['experience_ped'] or years > profile['age'] - 14:
+        errors.append('Дата получения категории не согласуется с возрастом или педагогическим стажем.')
     if profile['experience_ped'] + profile['experience_other'] > profile['age'] - 14:
         errors.append('Проверьте общий стаж с учётом возраста.')
     if profile['min_parallel'] > profile['max_parallel']:

@@ -1,0 +1,12 @@
+algorithm,balanced_accuracy,recall,top5
+Dummy majority,0.5,0.0,неприменимо
+KNN,0.5461031378837738,0.1598687294889826,"age, log_total_hours, class_manager, experience_ped, years_since_category"
+Decision Tree,0.641796320267152,0.726207219878106,num__log_total_hours (0.490); num__experience_ped (0.260); num__age (0.083); binary__class_manager (0.045); num__max_parallel (0.022)
+Logistic Regression,0.6558830584944543,0.6858884200656352,cat__education_level_ДПО (0.855); minmax__qualification_rank (0.785); minmax__min_parallel (0.528); rob__log_n_programs (0.479); cat__speciality_информатики (0.419)
+SVM,0.6414310564970626,0.6521331458040319,"log_n_programs, qualification_rank, education_level, years_since_category, experience_ped"
+Random Forest,0.6622270756471726,0.6624472573839663,num__log_total_hours (0.153); num__experience_ped (0.129); num__log_n_programs (0.127); num__age (0.117); binary__has_course_record (0.086)
+AdaBoost,0.5027501843601209,0.0070323488045007,num__log_n_programs (0.298); cat__education_level_ДПО (0.160); num__log_total_hours (0.140); binary__has_course_record (0.096); num__experience_ped (0.074)
+Stacking,0.6634933563022611,0.6905766526019691,Нет встроенной оценки исходных признаков
+Stacking | без балансировки,0.5285759982963635,0.0698546647913736,Нет встроенной оценки исходных признаков
+Stacking | class_weight,0.6634933563022611,0.6905766526019691,Нет встроенной оценки исходных признаков
+Stacking | SMOTENC,0.5,0.0,Нет встроенной оценки исходных признаков

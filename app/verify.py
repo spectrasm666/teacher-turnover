@@ -67,10 +67,10 @@ def main():
         assert validate_profile(bad), f'Не отклонено: {name}'
 
     model_path = ROOT / 'models' / 'stacking.joblib'
-    if not model_path.exists():
-        print('OK: пример и валидация формы работают. Модель отсутствует — '
-              'прогноз в приложении корректно отключается.')
-        return
+    if not model_path.is_file():
+        raise FileNotFoundError('Для полной проверки требуется models/stacking.joblib из архива LMS.')
+    if not (APP_DIR / 'data/features.csv').is_file():
+        raise FileNotFoundError('Для полной проверки требуется app/data/features.csv из архива LMS.')
     import joblib
     model = joblib.load(model_path)
     control = model.predict_proba(example.loc[:, model.feature_names_in_])[0,
@@ -79,13 +79,13 @@ def main():
     print(f'Контроль: {control:.6f}, через форму: {score:.6f}, '
           f'класс: {predicted}, порог: {threshold:.2f}')
     assert abs(control - score) < 1e-12, 'Оценка формы не совпала с контрольной.'
-    print('OK: прогноз совпадает с контрольным.')
+    if (not math.isclose(score, 0.588546, rel_tol=0, abs_tol=0.0000005)
+            or predicted != 1 or threshold != 0.5):
+        raise ValueError(f'Ожидалось 0.588546, класс 1 и порог 0.50. Получена оценка {score:.8f}. Проверьте версию модели.')
+    print('OK: прогноз совпадает с эталоном архивной модели.')
 
 
-if __name__ == '__main__':
-    main()
-
-if __name__ == '__main__':
+    # Проверяем также оба перехода в таблице для аналитики.
     data = pd.read_csv(APP_DIR / 'data/features.csv')
     assert len(data)==53999 and not data.duplicated(['year','id']).any()
     for year,n,absent in [(2022,17832,2469),(2023,17799,2133)]:
@@ -94,7 +94,14 @@ if __name__ == '__main__':
         assert len(subset)==n and (~present).sum()==absent
         assert (present==subset.status.eq('Есть в следующем году')).all()
     assert data.loc[data.year==2024,'status'].eq('Нет данных').all()
-    for change in [dict(speciality='учитель'),dict(qualification_rank=10),dict(n_parallels=9),
+    for change in [dict(age=19,experience_ped=1,experience_other=0,years_since_category=16),
+                   dict(years_since_category=11),dict(category_date_missing=True),dict(speciality='учитель'),dict(qualification_rank=10),dict(n_parallels=9),
                    dict(max_parallel=50),dict(n_programs=10,total_hours=1)]:
         assert validate_profile({**example_profile(),**change})
     print('OK: 53 999 профилей, статусы обоих переходов и ограничения формы.')
+
+
+if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError('Запускайте проверку без параметра -O.')
+    main()

@@ -4,13 +4,17 @@
 
 **[Статья](deliverables/report/article.pdf) · [Исследование в Jupyter](notebooks/final.ipynb) · [Запуск приложения](app/README.md) · [Требования к прототипу](deliverables/prototype/requirements-hw3.pdf)**
 
-## Результат
+[Презентация](deliverables/report/defense.pdf) · [Слайд-резюме](deliverables/report/poster.pdf) · [Скринкаст](deliverables/prototype/screencast.mp4)
+
+## Результат исходного эксперимента
 
 Из 17 799 педагогов 2023 года в следующем срезе отсутствовали 2 133. Стекинг обнаружил 1 541 случай. Из 7 702 предупреждений 6 161 оказались ложными. Оценки пригодны для изучения групп. Для индивидуальных кадровых решений этих данных недостаточно.
 
 | Recall | Precision | Balanced accuracy | ROC-AUC |
 |---:|---:|---:|---:|
 | 72,2 % | 20,0 % | 0,665 | 0,724 |
+
+При проверке дат образования изменились три профиля. После повторного обучения с теми же настройками сбалансированная точность составила 0,6636 вместо 0,6646. [Проверка дат и трёх порогов](results/recheck/README.md).
 
 ## Как устроено исследование
 
@@ -28,10 +32,13 @@
 - [Дополнительные проверки](results/final/README.md), [метрики и матрицы ошибок](results/homework09_part1/RESULTS.md).
 - [Как повторить расчёты](docs/REPRODUCING.md) и [указатель ноутбуков](notebooks/README.md).
 
-Для запуска из корня проекта в Python 3.12 установите зависимости приложения и разместите полученные от команды файлы в app/data/features.csv и models/stacking.joblib. Эти файлы исключены из Git.
+## Запуск приложения
+
+В открытой версии доступны сводные метрики и график SHAP. Запустите из корня проекта в Python 3.12.
 
 ```bash
 python -m pip install -r app/requirements.txt
-python app/verify.py
 python -m streamlit run app/app.py --server.address=127.0.0.1
 ```
+
+Полная версия с фильтрами и прогнозом для профиля поставляется через LMS в project.zip. В ней перед запуском выполните `python app/verify.py`. Профили и обученная модель в открытый репозиторий не входят.

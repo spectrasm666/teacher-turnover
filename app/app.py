@@ -78,7 +78,22 @@ def novice_profile():
 
 
 if not (Path(BASE) / 'data/features.csv').is_file():
-    st.error('Для аналитики нужен файл app/data/features.csv. См. инструкцию в app/README.md.')
+    st.title('Кадровая динамика школ')
+    st.info('Открытая версия показывает сохранённые результаты. Фильтры и расчёт по профилю доступны в полном архиве для LMS.')
+    summary = pd.read_csv(ROOT / 'results/homework09_part1/confusion_counts.csv')
+    row = summary[(summary.model == 'Stacking') & (summary.stage == 'after')].iloc[0]
+    a,b,c = st.columns(3)
+    a.metric('Профилей за 2023 год', int(row.TP + row.TN + row.FP + row.FN))
+    b.metric('Выявлено отсутствий', f'{row.TP} из {row.TP + row.FN}')
+    c.metric('Подтвердилось предупреждений', f'{row.TP / (row.TP + row.FP):.1%}')
+    st.caption('Прогноз относится к отсутствию записи в 2024 году. Причина отсутствия неизвестна.')
+    st.subheader('Сравнение моделей на тестовой выборке')
+    metrics = pd.read_csv(ROOT / 'results/homework09_part1/metrics_test.csv')
+    names = {'model':'Модель','balanced_accuracy':'Сбалансированная точность',
+             'precision':'Точность предупреждений','recall':'Полнота','ROC_AUC':'ROC-AUC'}
+    st.dataframe(metrics.loc[metrics.stage == 'after',list(names)].rename(columns=names).round(4), hide_index=True)
+    st.image(str(SHAP_PATH), caption='Вклад признаков в прогноз на выборке')
+    st.caption('Для полной версии нужны app/data/features.csv и models/stacking.joblib. См. app/README.md.')
     st.stop()
 features = load_features()
 st.sidebar.title('Кадровая динамика')
@@ -228,6 +243,7 @@ if page == 'Прогноз отсутствия':
             model_error = f'Не удалось загрузить модель: {exc}'
             st.error(f'Модель недоступна ({model_error}). Прогноз отключён.')
 
+    st.caption('Используется сохранённая модель основного эксперимента. Повторный расчёт с проверкой дат образования приведён отдельно в статье.')
     st.subheader('Профиль педагога')
     preset = st.selectbox('Заполнить примером', [
         'Тестовый пример из app/example.csv',
@@ -311,7 +327,7 @@ if page == 'Прогноз отсутствия':
         has_education_record = c1.checkbox('Есть запись об образовании',
                                            value=bool(defaults['has_education_record']),
                                            key=f'edurec_{key}')
-        c2.caption('Если дата категории неизвестна, стаж с момента её присвоения заполнит модель. Наличие программ определяется по их числу.')
+        c2.caption('Если категория или её дата неизвестны, отметьте отсутствие даты и укажите 0 лет. Модель обработает пропуск. Наличие программ определяется по их числу.')
         submitted = st.form_submit_button('Рассчитать оценку')
 
     profile = {
@@ -381,5 +397,5 @@ if page == 'Прогноз отсутствия':
     q4.metric('Precision', '20.0%')
     st.caption('Обучение: переход 2022 → 2023 (17 832 профиля). Проверка: 17 799 профилей '
                '2023 года с исходом по 2024 году, порог 0.50. Тестовый год уже изучался ранее; '
-               'для независимой проверки нужен новый период. Источник: docs/defense/facts.md, '
+               'для независимой проверки нужен новый период. Источник: '
                'results/homework09_part1.')

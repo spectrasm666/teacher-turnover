@@ -40,3 +40,14 @@ Thumbs.db
 # Private project data and model (do not publish)
 /app/data/features.csv
 /models/*.joblib
+
+# Выгрузки исторических ноутбуков и файлы закрытой сборки
+**/data/*.csv
+**/data/*.xlsx
+**/data/*.parquet
+**/data/processed/**
+!/data/processed/.gitkeep
+**/data/raw/**
+!/data/raw/.gitkeep
+project.zip
+thresholds.zip

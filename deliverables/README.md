@@ -5,4 +5,6 @@
 | Исследование | [Статья](report/article.pdf) · [LaTeX](report/latex.zip) · [Итоговый ноутбук](../notebooks/final.ipynb) |
 | Прототип | [Приложение](../app/README.md) · [Требования](prototype/requirements-hw3.pdf) · [Проверка функций](prototype/requirements-traceability.md) |
 
-Архив с кодом формируется отдельно от Git. Слайды и видеодемонстрация передаются отдельными файлами. Материалы в docs/presentation относятся к промежуточному семинару.
+[Презентация](report/defense.pdf) · [Постер](report/poster.pdf) · [Демонстрация](prototype/screencast.mp4)
+
+Полный архив с профилями и моделью предназначен для закрытой сдачи в LMS.
